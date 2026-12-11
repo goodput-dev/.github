@@ -1,12 +1,50 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/goodput-dev/.github/main/profile/assets/wordmark-dark.png">
+    <img src="https://raw.githubusercontent.com/goodput-dev/.github/main/profile/assets/wordmark-light.png" alt="Goodput" width="330">
+  </picture>
+</p>
 
-<!--
+<p align="center"><b>Stop choosing models.</b><br>
+Goodput picks the model for every step of your agent, judged on cost per successful outcome, and gives you a receipt for every decision.</p>
 
-**Here are some ideas to get you started:**
+<p align="center">
+  <a href="https://goodput.dev">goodput.dev</a> ·
+  <a href="https://docs.goodput.dev">Docs</a> ·
+  <a href="https://console.goodput.dev">Console</a>
+</p>
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+---
+
+**Goodput** is an outcome router that sits upstream of OpenRouter. Point any OpenAI SDK at `https://api.goodput.dev/v1`, set `model="goodput/auto"`, and every request is routed by what actually got the job done, not by a leaderboard. Each response carries a receipt: what was chosen, why, what it cost, and what your usual model would have cost.
+
+Underneath it is an open-source toolkit for running, testing, observing and shrinking LLM workloads on your own infrastructure. Each tool stands on its own, and they work best together.
+
+### What we build
+
+| tool | what it does | site |
+|---|---|---|
+| **[ultrallm](https://github.com/goodput-dev/ultrallm)** | Run every LLM provider behind one gateway your security team will approve: OpenAI-compatible, virtual keys, budgets, caching, guardrails, tamper-evident audit and signed builds. An open-source LiteLLM alternative in a single Rust binary. | [ultrallm.goodput.dev](https://ultrallm.goodput.dev) |
+| **[LMStore](https://github.com/goodput-dev/lmstore)** | See what your models actually did: store every trace over OTLP and query it with **LMQL**, a query language built for LLM traces. Evals, datasets and experiments are on the way. | [lmstore.goodput.dev](https://lmstore.goodput.dev) |
+| **[simllm](https://github.com/goodput-dev/simllm)** | Test your LLM stack without paying for tokens: a synthetic provider with realistic streaming, latency, refusals and errors, fully offline. | [simllm.goodput.dev](https://simllm.goodput.dev) |
+| **[lmdistill](https://github.com/goodput-dev/lmdistill)** | Research automated distillation end to end: find the workloads worth distilling, generate data from a teacher, train a student and check it before it ships. | [lmdistill.goodput.dev](https://lmdistill.goodput.dev) |
+| **[route-switch](https://github.com/goodput-dev/route-switch)** | Route across providers and let prompts improve themselves: an OpenAI-compatible router with MIPROv2 prompt optimisation and per-route analytics. | [route-switch.goodput.dev](https://route-switch.goodput.dev) |
+
+### How they fit
+
+```text
+  your app ──► ultrallm ──────────────► providers  (or Goodput's outcome router)
+                  │  OTLP traces            ▲
+                  ▼                         │  tests and CI
+               LMStore ◄──── simllm ────────┘
+                  │  datasets, scores
+                  ▼
+              lmdistill ──► smaller student model ──► served back through ultrallm
+```
+
+- **ultrallm** sends every call to whichever provider you choose, or to Goodput for outcome-based routing.
+- **LMStore** keeps the traces and the scores.
+- **simllm** stands in for real providers in tests.
+- **lmdistill** turns traces from proven workloads into cheaper models.
+
+<sub>Building on these tools or running them in production? Open an issue on the relevant repo, or reach us at <a href="https://goodput.dev">goodput.dev</a>.</sub>
