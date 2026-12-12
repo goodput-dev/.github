@@ -29,6 +29,7 @@ Underneath it is an open-source toolkit for running, testing, observing and shri
 | **[simllm](https://github.com/goodput-dev/simllm)** | Test your LLM stack without paying for tokens: a synthetic provider with realistic streaming, latency, refusals and errors, fully offline. | [simllm.goodput.dev](https://simllm.goodput.dev) |
 | **[lmdistill](https://github.com/goodput-dev/lmdistill)** | Research automated distillation end to end: find the workloads worth distilling, generate data from a teacher, train a student and check it before it ships. | [lmdistill.goodput.dev](https://lmdistill.goodput.dev) |
 | **[route-switch](https://github.com/goodput-dev/route-switch)** | Route across providers and let prompts improve themselves: an OpenAI-compatible router with MIPROv2 prompt optimisation and per-route analytics. | [route-switch.goodput.dev](https://route-switch.goodput.dev) |
+| **[goodput](https://github.com/goodput-dev/goodput)** | Drive Goodput from your terminal: sign in once, inspect workloads, runs and receipts, and share that login with ultrallm and lmdistill. | [docs.goodput.dev](https://docs.goodput.dev) |
 
 ### How they fit
 
@@ -46,5 +47,15 @@ Underneath it is an open-source toolkit for running, testing, observing and shri
 - **LMStore** keeps the traces and the scores.
 - **simllm** stands in for real providers in tests.
 - **lmdistill** turns traces from proven workloads into cheaper models.
+
+### Libraries and earlier projects
+
+- **[llmprogram](https://github.com/goodput-dev/llmprogram)**: define LLM programs in YAML with schema-validated inputs and outputs. Also for [TypeScript](https://github.com/goodput-dev/llmprogram-ts) and [Rust](https://github.com/goodput-dev/llmprogram-rs).
+- Earlier Goodput projects, now archived and being folded into the tools above:
+  - [checkstream](https://github.com/goodput-dev/checkstream): streaming guardrails, going into ultrallm.
+  - [llmtrace](https://github.com/goodput-dev/llmtrace): trace UI and SDK ingest, going into LMStore.
+  - [lmadapt](https://github.com/goodput-dev/lmadapt): adaptive curricula, going into lmdistill.
+  - [coderoute](https://github.com/goodput-dev/coderoute): cache-aware routing for coding agents, going into Goodput's router.
+  - [goodput-tune-api](https://github.com/goodput-dev/goodput-tune-api): fine-tuning and hosting, going into Goodput.
 
 <sub>Building on these tools or running them in production? Open an issue on the relevant repo, or reach us at <a href="https://goodput.dev">goodput.dev</a>.</sub>
