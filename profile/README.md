@@ -61,6 +61,9 @@ Underneath it is an open-source toolkit for running, testing, observing and shri
 ## Contributors
 
 <!-- contributors:start -->
+
+Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/goodput-dev/projects/1) or say hello in [Discussions](https://github.com/orgs/goodput-dev/discussions).
+
 <!-- contributors:end -->
 
 <sub>Building on these tools or running them in production? Open an issue on the relevant repo, or reach us at <a href="https://goodput.dev">goodput.dev</a>.</sub>
