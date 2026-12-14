@@ -1,0 +1,10 @@
+{
+  "org": "goodput-dev",
+  "owners": ["dipankar"],
+  "exclude": ["claude"],
+  "exclude_repos": [],
+  "since": {},
+  "board_url": "https://github.com/orgs/goodput-dev/projects/1",
+  "discussions_url": "https://github.com/orgs/goodput-dev/discussions",
+  "max": 100
+}

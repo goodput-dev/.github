@@ -58,4 +58,9 @@ Underneath it is an open-source toolkit for running, testing, observing and shri
   - [coderoute](https://github.com/goodput-dev/coderoute): cache-aware routing for coding agents, going into Goodput's router.
   - [goodput-tune-api](https://github.com/goodput-dev/goodput-tune-api): fine-tuning and hosting, going into Goodput.
 
+## Contributors
+
+<!-- contributors:start -->
+<!-- contributors:end -->
+
 <sub>Building on these tools or running them in production? Open an issue on the relevant repo, or reach us at <a href="https://goodput.dev">goodput.dev</a>.</sub>
