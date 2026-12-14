@@ -48,6 +48,10 @@ Ask in the project's Discussions under **Q&A**.
 
 Goodput runs a voluntary [Open Source Mentorship Programme](https://github.com/goodput-dev/.github/discussions/6): review, help scoping work, and credit for people who want to grow by contributing. To join, introduce yourself in [Mentorship: introduce yourself](https://github.com/goodput-dev/.github/discussions/5), or open a PR on a `good first issue` and mention that you'd like mentorship.
 
+## Becoming a member
+
+People who contribute regularly (for example several merged pull requests, or sustained help with reviews and issues) are invited to join the organisation's **Contributors** team. Members of the team get triage access to the public repositories, so they can label and close issues, request reviews and help steer pull requests. Membership is a thank-you, not an obligation, and you can leave at any time. Once you accept, you can choose to show your membership publicly on the organisation page.
+
 ## Security
 
 Never report a security problem in a public issue, pull request or discussion. Instead, open the affected repository's **Security** tab and choose **Report a vulnerability**. Private vulnerability reporting is enabled on every public repository, and only the maintainers can see the report.
