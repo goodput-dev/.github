@@ -50,7 +50,7 @@ Goodput runs a voluntary [Open Source Mentorship Programme](https://github.com/g
 
 ## Security
 
-Please don't report security problems in public issues or discussions. Use the repository's private vulnerability reporting (the **Security** tab, then **Report a vulnerability**), or see its SECURITY.md where one exists.
+Never report a security problem in a public issue, pull request or discussion. Instead, open the affected repository's **Security** tab and choose **Report a vulnerability**. Private vulnerability reporting is enabled on every public repository, and only the maintainers can see the report.
 
 ## Code of conduct
 
