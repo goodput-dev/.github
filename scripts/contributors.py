@@ -106,6 +106,26 @@ def graphql(query, variables):
     return data["data"]
 
 
+def is_flagged(login):
+    """True if GitHub hides the account from search, as it does for flagged
+    (spam-restricted) users. Those accounts are left off the wall."""
+    url = API + "/search/users?" + urllib.parse.urlencode({"q": "user:" + login})
+    for attempt in range(3):
+        try:
+            data, _ = _request(url)
+            time.sleep(2.1)  # search API: 30 requests a minute
+            return data.get("total_count", 0) == 0
+        except urllib.error.HTTPError as e:
+            if e.code == 422:
+                time.sleep(2.1)
+                return True
+            if e.code in (403, 429) and attempt < 2:
+                time.sleep(61)
+                continue
+            raise
+    return False
+
+
 # --------------------------------------------------------------------------
 # Collection
 # --------------------------------------------------------------------------
@@ -365,7 +385,12 @@ def main():
             collect_discussions(org, name, people, log)
 
     fill_first_commit(org, people, log)
-    ranked = rank(people)
+    ranked = []
+    for p in rank(people)[:int(cfg.get("max", 100))]:
+        if is_flagged(p["login"]):
+            log("  %s: hidden by GitHub (flagged), left off the wall" % p["login"])
+        else:
+            ranked.append(p)
 
     for p in ranked:
         log("  %-24s commits=%d prs=%d issues=%d comments=%d discussions=%d first=%s repos=%s" % (
