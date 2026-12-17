@@ -50,7 +50,7 @@ Goodput runs a voluntary [Open Source Mentorship Programme](https://github.com/g
 
 ## Becoming a member
 
-Contributors with **at least four merged pull requests** are invited to join the organisation's **Contributors** team. (The first three outside members of the team were invited earlier, at the maintainers' discretion; from then on, four merged pull requests is the bar.) Members of the team get triage access to the public repositories, so they can label and close issues, request reviews and help steer pull requests. Membership is a thank-you, not an obligation, and you can leave at any time. Once you accept, you can choose to show your membership publicly on the organisation page.
+Contributors with **at least four merged pull requests** are invited to join the organisation's **Contributors** team. (The first three outside members of the team were invited earlier, at the maintainers' discretion; from then on, four merged pull requests is the bar.) Access is per repository: members get triage access on the repositories where they have had pull requests merged, so they can label and close issues, request reviews and help steer pull requests there. When your first pull request is merged in another repository, you are added to that repository too. Membership is a thank-you, not an obligation, and you can leave at any time. Once you accept, you can choose to show your membership publicly on the organisation page.
 
 ## Security
 
