@@ -64,8 +64,10 @@ Underneath it is an open-source toolkit for running, testing, observing and shri
 
 <p align="left">
 <a href="https://github.com/iannini25"><img src="https://github.com/iannini25.png?size=96" width="48" height="48" alt="iannini25" title="iannini25"></a>
+<a href="https://github.com/Dani-Google"><img src="https://github.com/Dani-Google.png?size=96" width="48" height="48" alt="Dani-Google" title="Dani-Google"></a>
 <a href="https://github.com/exitliqllm"><img src="https://github.com/exitliqllm.png?size=96" width="48" height="48" alt="exitliqllm" title="exitliqllm"></a>
 <a href="https://github.com/Kadafimuamar"><img src="https://github.com/Kadafimuamar.png?size=96" width="48" height="48" alt="Kadafimuamar" title="Kadafimuamar"></a>
+<a href="https://github.com/easedai"><img src="https://github.com/easedai.png?size=96" width="48" height="48" alt="easedai" title="easedai"></a>
 <a href="https://github.com/cooldk"><img src="https://github.com/cooldk.png?size=96" width="48" height="48" alt="cooldk" title="cooldk"></a>
 </p>
 
