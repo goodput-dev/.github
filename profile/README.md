@@ -70,6 +70,9 @@ Underneath it is an open-source toolkit for running, testing, observing and shri
 <a href="https://github.com/easedai"><img src="https://github.com/easedai.png?size=96" width="48" height="48" alt="easedai" title="easedai"></a>
 <a href="https://github.com/rajvveer"><img src="https://github.com/rajvveer.png?size=96" width="48" height="48" alt="rajvveer" title="rajvveer"></a>
 <a href="https://github.com/diasso-admin"><img src="https://github.com/diasso-admin.png?size=96" width="48" height="48" alt="diasso-admin" title="diasso-admin"></a>
+<a href="https://github.com/Paradoxicaly"><img src="https://github.com/Paradoxicaly.png?size=96" width="48" height="48" alt="Paradoxicaly" title="Paradoxicaly"></a>
+<a href="https://github.com/Thauma109"><img src="https://github.com/Thauma109.png?size=96" width="48" height="48" alt="Thauma109" title="Thauma109"></a>
+<a href="https://github.com/Mahdere2"><img src="https://github.com/Mahdere2.png?size=96" width="48" height="48" alt="Mahdere2" title="Mahdere2"></a>
 <a href="https://github.com/cooldk"><img src="https://github.com/cooldk.png?size=96" width="48" height="48" alt="cooldk" title="cooldk"></a>
 </p>
 
