@@ -60,6 +60,8 @@ Underneath it is an open-source toolkit for running, testing, observing and shri
 
 ## Contributors
 
+Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/goodput-dev/talent) so clients and employers can find your work.
+
 <!-- contributors:start -->
 
 <p align="left">
