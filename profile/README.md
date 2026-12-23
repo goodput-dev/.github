@@ -58,6 +58,28 @@ Underneath it is an open-source toolkit for running, testing, observing and shri
   - [coderoute](https://github.com/goodput-dev/coderoute): cache-aware routing for coding agents, going into Goodput's router.
   - [goodput-tune-api](https://github.com/goodput-dev/goodput-tune-api): fine-tuning and hosting, going into Goodput.
 
+### Pick a track
+
+New here? Pick the kind of work you enjoy. Each link is a search of open `good first issue` issues:
+
+- **No code: docs, examples and listings.** [Docs and listing issues](https://github.com/search?q=org%3Agoodput-dev+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3Adocumentation%2Cdocs%2Clisting&type=issues) across every project, including the awesome lists.
+- **Rust.** [ultrallm, LMStore, simllm, lmdistill, the goodput CLI and llmprogram-rs](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+-label%3Alisting+repo%3Agoodput-dev%2Fultrallm+repo%3Agoodput-dev%2Flmstore+repo%3Agoodput-dev%2Fsimllm+repo%3Agoodput-dev%2Flmdistill+repo%3Agoodput-dev%2Fgoodput+repo%3Agoodput-dev%2Fllmprogram-rs&type=issues).
+- **Go.** [route-switch](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+-label%3Alisting+repo%3Agoodput-dev%2Froute-switch&type=issues).
+- **Python and TypeScript.** [llmprogram and llmprogram-ts](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+-label%3Alisting+repo%3Agoodput-dev%2Fllmprogram+repo%3Agoodput-dev%2Fllmprogram-ts&type=issues).
+
+Comment on an issue to claim it. The [contributing guide](https://github.com/goodput-dev/.github/blob/main/CONTRIBUTING.md) covers the rest.
+
+### Finished one? Try a second project
+
+A second project is the quickest way to learn how the pieces fit:
+
+- **simllm with ultrallm, lmdistill or route-switch:** all three use simllm as an offline stand-in for real providers in their quick starts and tests. Know one side? The other will make sense quickly.
+- **ultrallm and LMStore:** ultrallm exports traces over OTLP, and LMStore, which stores and queries OTLP traces, is their planned destination.
+- **llmprogram in Python, TypeScript and Rust:** the same YAML program format in three languages, so a feature in one is often an issue in the others.
+- **[`integration` issues](https://github.com/search?q=org%3Agoodput-dev+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues)** connect a project to the tools people already use.
+
+Merged work is credited on the wall below, and you can list yourself in **[Goodput talent](https://github.com/goodput-dev/talent)** with your merged pull requests as proof of work. Tips: [Standing out as a Goodput contributor](https://github.com/goodput-dev/.github/blob/main/STANDING-OUT.md).
+
 ## Contributors
 
 <!-- contributors:start -->

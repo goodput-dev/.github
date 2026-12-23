@@ -14,11 +14,16 @@ All open work is on the [Goodput OSS roadmap board](https://github.com/orgs/good
 
 Look for these labels:
 
-- `good first issue`: small, well-defined, good for a first contribution.
-- `help wanted`: maintainers would welcome a contribution.
-- `agent-ready`: scoped with file pointers and acceptance criteria, so it suits a coding agent (and anyone who likes a clear brief).
+| label | meaning |
+|---|---|
+| `good first issue` | Small, well-defined, good for a first contribution. |
+| `help wanted` | Maintainers would welcome a contribution. |
+| `agent-ready` | Scoped with file pointers and acceptance criteria, so it suits a coding agent (and anyone who likes a clear brief). |
+| `integration` | Connects a project to another of our projects or to an outside tool. A good second issue once you know one codebase. |
 
 Issues without `help wanted` usually need a maintainer decision or access to release credentials. You're welcome to comment on them, but please check before starting a PR.
+
+Quick links: [all good first issues](https://github.com/search?q=org%3Agoodput-dev+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues) · [help wanted](https://github.com/search?q=org%3Agoodput-dev+is%3Aissue+is%3Aopen+label%3A%22help+wanted%22&type=issues) · [agent-ready](https://github.com/search?q=org%3Agoodput-dev+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues) · [integration](https://github.com/search?q=org%3Agoodput-dev+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues). Not sure which project to start with? [Pick a track](https://github.com/goodput-dev) on the organisation page.
 
 ## Claiming an issue
 
@@ -35,6 +40,12 @@ Comment on the issue to say you're working on it, so two people don't do the sam
 Commit messages should say what changed and why in plain English. Coding agents are welcome: you're responsible for understanding and standing behind every line in the PR.
 
 When you need a real LLM upstream in a test or a screenshot, use [simllm](https://github.com/goodput-dev/simllm), so the result is offline, deterministic and needs no keys.
+
+## Credit
+
+- **Contributor wall.** People whose work has landed in our public repositories appear on the contributor wall on the [goodput-dev profile](https://github.com/goodput-dev). It is refreshed every Monday.
+- **Talent hub.** Once a pull request of yours is merged in a public goodput-dev repository, you can add a page to [goodput-dev/talent](https://github.com/goodput-dev/talent) that links your merged work. See [how to join](https://github.com/goodput-dev/talent/blob/main/JOINING.md).
+- **Making it count.** [Standing out as a contributor](STANDING-OUT.md) has tips on making your work easy to find, on CVs and on writing about what you built.
 
 ## Design questions and ideas
 
