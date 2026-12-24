@@ -89,13 +89,14 @@ Merged work is credited on the wall below, and you can list yourself in **[Goodp
 <a href="https://github.com/Dani-Google"><img src="https://github.com/Dani-Google.png?size=96" width="48" height="48" alt="Dani-Google" title="Dani-Google"></a>
 <a href="https://github.com/Mahdere2"><img src="https://github.com/Mahdere2.png?size=96" width="48" height="48" alt="Mahdere2" title="Mahdere2"></a>
 <a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
+<a href="https://github.com/Thauma109"><img src="https://github.com/Thauma109.png?size=96" width="48" height="48" alt="Thauma109" title="Thauma109"></a>
+<a href="https://github.com/nightlab-agent"><img src="https://github.com/nightlab-agent.png?size=96" width="48" height="48" alt="nightlab-agent" title="nightlab-agent"></a>
 <a href="https://github.com/exitliqllm"><img src="https://github.com/exitliqllm.png?size=96" width="48" height="48" alt="exitliqllm" title="exitliqllm"></a>
 <a href="https://github.com/Kadafimuamar"><img src="https://github.com/Kadafimuamar.png?size=96" width="48" height="48" alt="Kadafimuamar" title="Kadafimuamar"></a>
 <a href="https://github.com/easedai"><img src="https://github.com/easedai.png?size=96" width="48" height="48" alt="easedai" title="easedai"></a>
 <a href="https://github.com/rajvveer"><img src="https://github.com/rajvveer.png?size=96" width="48" height="48" alt="rajvveer" title="rajvveer"></a>
-<a href="https://github.com/diasso-admin"><img src="https://github.com/diasso-admin.png?size=96" width="48" height="48" alt="diasso-admin" title="diasso-admin"></a>
 <a href="https://github.com/Paradoxicaly"><img src="https://github.com/Paradoxicaly.png?size=96" width="48" height="48" alt="Paradoxicaly" title="Paradoxicaly"></a>
-<a href="https://github.com/Thauma109"><img src="https://github.com/Thauma109.png?size=96" width="48" height="48" alt="Thauma109" title="Thauma109"></a>
+<a href="https://github.com/aaqilmohamedkt"><img src="https://github.com/aaqilmohamedkt.png?size=96" width="48" height="48" alt="aaqilmohamedkt" title="aaqilmohamedkt"></a>
 <a href="https://github.com/cooldk"><img src="https://github.com/cooldk.png?size=96" width="48" height="48" alt="cooldk" title="cooldk"></a>
 </p>
 
