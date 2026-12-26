@@ -82,6 +82,8 @@ Merged work is credited on the wall below, and you can list yourself in **[Goodp
 
 ## Contributors
 
+Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/goodput-dev/talent) so clients and employers can find your work.
+
 <!-- contributors:start -->
 
 <p align="left">
